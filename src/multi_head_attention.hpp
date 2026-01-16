@@ -62,10 +62,10 @@ public:
         return concat_heads;
     }
 
-    Tensor forward(const Tensor& x) {
-        int T = x.rows(); // sequence length
+        Tensor forward(const Tensor& x) {
+            int T = x.rows(); // sequence length
 
-        //Project
+            //Project
         Tensor Q = W_q.forward(x); // (T, d_model)
         Tensor K = W_k.forward(x); // (T, d_model)
         Tensor V = W_v.forward(x); // (T, d_model)
